@@ -1,0 +1,8 @@
+.DS_Store
+.idea
+*~
+*.o
+
+fibonacci_calculator_(c++)/fib
+matrix_ops_(c++)/matrixops
+single-node_perceptron_(c++)/perceptron
