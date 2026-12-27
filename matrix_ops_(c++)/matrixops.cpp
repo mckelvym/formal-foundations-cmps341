@@ -142,7 +142,7 @@ int main(){
         cin >> dummy;
       }
       // multiply by a scalar
-      else if(menuchoise == 7){
+      else if(menuchoice == 7){
         scalarMultiplication(A, 2);
       }
     }
