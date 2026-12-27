@@ -51,9 +51,10 @@ There were 376 additions for the 12th value.
 Goodbye!
 ```
 
-Known limitation: the counter also counts each call for n = 1, which does no addition. For n = 5, the program shows 12, but the recursion does 7 additions.
+Known limitations:
 
-Known limitation: the assignment asks for each version on one graph. This folder has only the recursive version.
+- The counter also counts each call for n = 1, which does no addition. For n = 5, the program shows 12, but the recursion does 7 additions.
+- The assignment asks for each version on one graph. This folder has only the recursive version.
 
 ## Matrix calculator
 
@@ -80,7 +81,9 @@ To run the program, type `./matrixops`. These are the results for A = [1 2; 3 4]
 | A to the power 2 | [7 10; 15 22] |
 | A × scalar | [2 4; 6 8] |
 
-Known limitation: operation 7 does not ask for the scalar. It always multiplies A by 2, and it does not show the result.
+Known limitation:
+
+- Operation 7 does not ask for the scalar. It always multiplies A by 2, and it does not show the result.
 
 ## Single-node perceptron
 
@@ -115,8 +118,8 @@ w2 = 39488.9
 bias = 7630.12
 ```
 
-Known limitation: the program divides `rand()` by 32768 to get start values between 0 and 1. On Linux and macOS, `RAND_MAX` is 2147483647, so the start values can be as large as 65536.
+Known limitations:
 
-Known limitation: the training step calculates the error from the net input, not from the output of the transfer function.
-
-Known limitation: the bias does not change during training, because the training function gets a copy of the bias.
+- The program divides `rand()` by 32768 to get start values between 0 and 1. On Linux and macOS, `RAND_MAX` is 2147483647, so the start values can be as large as 65536.
+- The training step calculates the error from the net input, not from the output of the transfer function.
+- The bias does not change during training, because the training function gets a copy of the bias.
